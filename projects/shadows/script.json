@@ -1,0 +1,12 @@
+{"voice": "bm_george", "speed": 0.93, "lines": [
+["This is me, in nineteen ninety nine. Three people. Count the shadows.", 0.6],
+["Four.", 0.95],
+["My grandmother wasn't surprised. She went and got her old photo box.", 0.55],
+["Nineteen fifty one. Her, as a baby. The extra shadow, far behind.", 0.5],
+["Nineteen seventy six. My mother. Closer.", 0.65],
+["Grandma said, it takes a generation to take one step. It's been walking toward us for seventy five years.", 0.9],
+["My daughter was born last week. This morning I took her first photo. Just her, on the blanket.", 0.65],
+["Two shadows. And the second one was holding her hand.", 0.95],
+["She was smiling. At the empty air.", 0.0]],
+"pron": {},
+"show": {"nineteen ninety nine": "1999", "nineteen fifty one": "1951", "nineteen seventy six": "1976", "seventy five": "75"}}
