@@ -1,0 +1,100 @@
+{
+ "voice": "am_adam",
+ "speed": 1.0,
+ "lines": [
+  [
+   "There are thirteen steps down to my basement.",
+   0.3
+  ],
+  [
+   "I count them every night. Count with me.",
+   0.3
+  ],
+  [
+   "One.",
+   0.24
+  ],
+  [
+   "Two.",
+   0.24
+  ],
+  [
+   "Three.",
+   0.24
+  ],
+  [
+   "Four.",
+   0.24
+  ],
+  [
+   "Five.",
+   0.24
+  ],
+  [
+   "Six.",
+   0.24
+  ],
+  [
+   "Seven.",
+   0.24
+  ],
+  [
+   "Eight.",
+   0.24
+  ],
+  [
+   "Nine.",
+   0.24
+  ],
+  [
+   "Ten.",
+   0.24
+  ],
+  [
+   "Eleven.",
+   0.24
+  ],
+  [
+   "Twelve.",
+   0.24
+  ],
+  [
+   "Thirteen.",
+   0.55
+  ],
+  [
+   "Last night, I reached the bottom, and my foot kept going.",
+   0.55
+  ],
+  [
+   "Fourteen.",
+   0.8,
+   {
+    "fx": "whisper",
+    "speed": 0.8
+   }
+  ],
+  [
+   "There is no fourteenth step. I poured that floor myself.",
+   0.5
+  ],
+  [
+   "Tonight, I stopped at thirteen. And I stayed very still.",
+   0.5
+  ],
+  [
+   "Below me, in the dark, something kept counting.",
+   0.7
+  ],
+  [
+   "Fifteen.",
+   0.9,
+   {
+    "fx": "whisper",
+    "speed": 0.75
+   }
+  ]
+ ],
+ "pron": {},
+ "show": {}
+}

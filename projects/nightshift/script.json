@@ -1,0 +1,52 @@
+{
+ "voice": "am_adam",
+ "speed": 1.0,
+ "lines": [
+  [
+   "I took a night shift at a gas station. My boss left me rules.",
+   0.55
+  ],
+  [
+   "One. When the bell rings, say good evening. Even if nobody walks in.",
+   0.55
+  ],
+  [
+   "Two. Never look at the monitor when the bell rings.",
+   0.55
+  ],
+  [
+   "Three. The man at pump four never pays inside.",
+   0.55
+  ],
+  [
+   "Four. At three seventeen, turn off every light.",
+   0.6
+  ],
+  [
+   "The fifth rule was torn off.",
+   0.75
+  ],
+  [
+   "Last night, the bell rang at three seventeen. Nobody walked in. I said good evening.",
+   0.5
+  ],
+  [
+   "I turned off the lights. Then I looked at the monitor.",
+   0.6
+  ],
+  [
+   "The man from pump four was standing behind me.",
+   0.9
+  ],
+  [
+   "Good evening.",
+   1.0,
+   {
+    "fx": "whisper",
+    "speed": 0.75
+   }
+  ]
+ ],
+ "pron": {},
+ "show": {}
+}

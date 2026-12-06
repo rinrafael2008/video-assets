@@ -1,0 +1,55 @@
+{
+ "total": 34.753,
+ "lines": [
+  {
+   "text": "I took a night shift at a gas station. My boss left me rules.",
+   "start": 0.0,
+   "end": 3.648
+  },
+  {
+   "text": "One. When the bell rings, say good evening. Even if nobody walks in.",
+   "start": 4.198,
+   "end": 8.038
+  },
+  {
+   "text": "Two. Never look at the monitor when the bell rings.",
+   "start": 8.588,
+   "end": 11.105
+  },
+  {
+   "text": "Three. The man at pump four never pays inside.",
+   "start": 11.655,
+   "end": 14.343
+  },
+  {
+   "text": "Four. At three seventeen, turn off every light.",
+   "start": 14.893,
+   "end": 17.517
+  },
+  {
+   "text": "The fifth rule was torn off.",
+   "start": 18.117,
+   "end": 19.675
+  },
+  {
+   "text": "Last night, the bell rang at three seventeen. Nobody walked in. I said good evening.",
+   "start": 20.425,
+   "end": 25.203
+  },
+  {
+   "text": "I turned off the lights. Then I looked at the monitor.",
+   "start": 25.703,
+   "end": 28.391
+  },
+  {
+   "text": "The man from pump four was standing behind me.",
+   "start": 28.991,
+   "end": 31.573
+  },
+  {
+   "text": "Good evening.",
+   "start": 32.473,
+   "end": 33.753
+  }
+ ]
+}
