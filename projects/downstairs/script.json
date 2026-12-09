@@ -1,0 +1,65 @@
+{
+ "voice": "am_adam",
+ "speed": 1.0,
+ "lines": [
+  [
+   "My mom texted me: do not come downstairs.",
+   0.3
+  ],
+  [
+   "Then my mom called my name from the kitchen.",
+   0.55
+  ],
+  [
+   "At midnight, the front door opened.",
+   0.3
+  ],
+  [
+   "Honey, I'm home!",
+   0.45,
+   {
+    "voice": "af_heart",
+    "speed": 1.0
+   }
+  ],
+  [
+   "Same voice. Same cheerful tone. I got out of bed. My phone buzzed.",
+   0.45
+  ],
+  [
+   "Do not come downstairs. I'm still at the office. Whatever is in our house, sounds like me.",
+   0.5,
+   {
+    "speed": 0.95
+   }
+  ],
+  [
+   "Sweetheart? Come down. I know you're awake.",
+   0.5,
+   {
+    "voice": "af_heart",
+    "speed": 0.95,
+    "gain": 0.8
+   }
+  ],
+  [
+   "I typed: what do I do? She wrote back: Don't answer it. It can hear you.",
+   0.55
+  ],
+  [
+   "My doorknob turned. And softly, through the door:",
+   0.25
+  ],
+  [
+   "Sweetie? Who are you texting?",
+   0.9,
+   {
+    "voice": "af_heart",
+    "fx": "whisper",
+    "speed": 0.8
+   }
+  ]
+ ],
+ "pron": {},
+ "show": {}
+}

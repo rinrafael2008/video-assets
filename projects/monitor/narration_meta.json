@@ -1,0 +1,55 @@
+{
+ "total": 30.652,
+ "lines": [
+  {
+   "text": "Last night, our baby monitor spoke.",
+   "start": 0.0,
+   "end": 1.963
+  },
+  {
+   "text": "Daddy, I'm scared.",
+   "start": 2.313,
+   "end": 4.041
+  },
+  {
+   "text": "Our daughter is four months old. She can't talk.",
+   "start": 4.591,
+   "end": 7.001
+  },
+  {
+   "text": "I grabbed the screen. She was asleep in her crib, perfectly still.",
+   "start": 7.501,
+   "end": 11.043
+  },
+  {
+   "text": "But the closet door was open one inch. We keep it taped shut.",
+   "start": 11.543,
+   "end": 14.849
+  },
+  {
+   "text": "The speaker crackled again. Closer this time.",
+   "start": 15.349,
+   "end": 17.931
+  },
+  {
+   "text": "Daddy, tell her to stop pretending to sleep.",
+   "start": 18.331,
+   "end": 22.277
+  },
+  {
+   "text": "On the screen, my daughter opened her eyes.",
+   "start": 22.877,
+   "end": 24.989
+  },
+  {
+   "text": "And slowly, she turned to look at the camera.",
+   "start": 25.489,
+   "end": 27.623
+  },
+  {
+   "text": "Daddy?",
+   "start": 28.323,
+   "end": 29.752
+  }
+ ]
+}

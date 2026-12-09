@@ -1,0 +1,63 @@
+{
+ "voice": "am_adam",
+ "speed": 1.0,
+ "lines": [
+  [
+   "Last night, our baby monitor spoke.",
+   0.35
+  ],
+  [
+   "Daddy, I'm scared.",
+   0.55,
+   {
+    "voice": "af_nicole",
+    "fx": "whisper",
+    "speed": 0.8
+   }
+  ],
+  [
+   "Our daughter is four months old. She can't talk.",
+   0.5
+  ],
+  [
+   "I grabbed the screen. She was asleep in her crib, perfectly still.",
+   0.5
+  ],
+  [
+   "But the closet door was open one inch. We keep it taped shut.",
+   0.5
+  ],
+  [
+   "The speaker crackled again. Closer this time.",
+   0.4
+  ],
+  [
+   "Daddy, tell her to stop pretending to sleep.",
+   0.6,
+   {
+    "voice": "af_nicole",
+    "fx": "whisper",
+    "speed": 0.8
+   }
+  ],
+  [
+   "On the screen, my daughter opened her eyes.",
+   0.5
+  ],
+  [
+   "And slowly, she turned to look at the camera.",
+   0.7
+  ],
+  [
+   "Daddy?",
+   0.9,
+   {
+    "voice": "af_nicole",
+    "fx": "whisper",
+    "speed": 0.7
+   }
+  ]
+ ],
+ "pron": {},
+ "show": {}
+}

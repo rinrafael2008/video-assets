@@ -1,0 +1,55 @@
+{
+ "total": 33.102,
+ "lines": [
+  {
+   "text": "My mom texted me: do not come downstairs.",
+   "start": 0.0,
+   "end": 2.752
+  },
+  {
+   "text": "Then my mom called my name from the kitchen.",
+   "start": 3.052,
+   "end": 5.441
+  },
+  {
+   "text": "At midnight, the front door opened.",
+   "start": 5.991,
+   "end": 7.826
+  },
+  {
+   "text": "Honey, I'm home!",
+   "start": 8.126,
+   "end": 9.299
+  },
+  {
+   "text": "Same voice. Same cheerful tone. I got out of bed. My phone buzzed.",
+   "start": 9.749,
+   "end": 13.867
+  },
+  {
+   "text": "Do not come downstairs. I'm still at the office. Whatever is in our house, sounds like me.",
+   "start": 14.317,
+   "end": 19.351
+  },
+  {
+   "text": "Sweetheart? Come down. I know you're awake.",
+   "start": 19.851,
+   "end": 22.39
+  },
+  {
+   "text": "I typed: what do I do? She wrote back: Don't answer it. It can hear you.",
+   "start": 22.89,
+   "end": 26.581
+  },
+  {
+   "text": "My doorknob turned. And softly, through the door:",
+   "start": 27.131,
+   "end": 29.84
+  },
+  {
+   "text": "Sweetie? Who are you texting?",
+   "start": 30.09,
+   "end": 32.202
+  }
+ ]
+}
